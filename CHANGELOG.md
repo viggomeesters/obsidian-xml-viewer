@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Fix: in a narrow pane (a split or a small window) the outline no longer covers the tree. The outline now sits below the tree and the view scrolls; the wide layout is unchanged. The viewer now follows the width of its own pane, so this also applies in a split next to another note.
+
 ## [0.1.3] - 2026-12-15
 
 - Tree and source view take the theme's code colours instead of fixed colours, so the viewer follows the theme and light or dark mode; element text is readable in light mode.
