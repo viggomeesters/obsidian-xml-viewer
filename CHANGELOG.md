@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.4] - 2026-12-15
 
 - Fix: in a narrow pane (a split or a small window) the outline no longer covers the tree. The outline now sits below the tree and the view scrolls; the wide layout is unchanged. The viewer now follows the width of its own pane, so this also applies in a split next to another note.
 
