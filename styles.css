@@ -1,4 +1,6 @@
 .xml-viewer {
+  container-name: xml-viewer;
+  container-type: inline-size;
   --xml-viewer-border: var(--background-modifier-border);
   --xml-viewer-muted: var(--text-muted);
   --xml-viewer-code: var(--font-monospace);
@@ -409,6 +411,27 @@
   text-align: center;
 }
 
+/* Narrow pane (a split, a sidebar): by the viewer's own width. */
+@container xml-viewer (max-width: 760px) {
+  .xml-viewer__header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .xml-viewer__toolbar {
+    justify-content: flex-start;
+  }
+
+  /* Stacked: tree and outline keep their own height and the view scrolls,
+     instead of the tree spilling over the outline in a body cut to the pane. */
+  .xml-viewer__body {
+    flex: 0 0 auto;
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 12px;
+  }
+}
+
+/* Narrow window, for where the container query does not apply. */
 @media (max-width: 760px) {
   .xml-viewer {
     padding: 12px;
@@ -423,7 +446,11 @@
     justify-content: flex-start;
   }
 
+  /* Stacked: tree and outline keep their own height and the view scrolls,
+     instead of the tree spilling over the outline in a body cut to the pane. */
   .xml-viewer__body {
-    grid-template-columns: 1fr;
+    flex: 0 0 auto;
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 12px;
   }
 }
