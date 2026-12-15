@@ -34,3 +34,14 @@ Community releases must include:
 - `main.js`
 - `manifest.json`
 - `styles.css`
+
+## Releasing
+
+Only the maintainer, or an agent the maintainer asked to release. With the version bump and the `CHANGELOG.md` section merged to `main`:
+
+```bash
+./scripts/release-local.sh 0.1.3 --dry-run   # clean clone of main, version and changelog check, ./scripts/check.sh, checksums; nothing tagged or published
+./scripts/release-local.sh 0.1.3             # the same, then tag, GitHub release (main.js, manifest.json, styles.css, SHA256SUMS.txt) and ./scripts/check.sh --release
+```
+
+The manually started workflow in `.github/workflows/release.yml` is not used while GitHub Actions is unavailable on this account; the release then carries SHA-256 checksums instead of a build attestation. A published release is never replaced; a fix gets a new version.
