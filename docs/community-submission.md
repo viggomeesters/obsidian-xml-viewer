@@ -1,6 +1,6 @@
 # Community Submission Checklist
 
-Current release target: `0.1.0`
+Checklist as completed for the first submission, release `0.1.0`.
 
 ## Repository
 

@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.1.3] - 2026-12-15
 
 - Tree and source view take the theme's code colours instead of fixed colours, so the viewer follows the theme and light or dark mode; element text is readable in light mode.
 
