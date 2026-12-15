@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Tree and source view take the theme's code colours instead of fixed colours, so the viewer follows the theme and light or dark mode; element text is readable in light mode.
+
 ## 0.1.2 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
