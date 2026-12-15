@@ -2,12 +2,13 @@
   --xml-viewer-border: var(--background-modifier-border);
   --xml-viewer-muted: var(--text-muted);
   --xml-viewer-code: var(--font-monospace);
-  --xml-viewer-tag: #59c8ff;
-  --xml-viewer-attr: #ffad4d;
-  --xml-viewer-string: #e6d85c;
-  --xml-viewer-comment: #7f7a66;
-  --xml-viewer-cdata: #39d98a;
-  --xml-viewer-text: #f2f2f2;
+  /* Syntax colours come from the theme, like code blocks. */
+  --xml-viewer-tag: var(--code-tag);
+  --xml-viewer-attr: var(--code-property);
+  --xml-viewer-string: var(--code-string);
+  --xml-viewer-comment: var(--code-comment);
+  --xml-viewer-cdata: var(--code-value);
+  --xml-viewer-text: var(--code-normal);
   display: flex;
   flex-direction: column;
   height: 100%;
